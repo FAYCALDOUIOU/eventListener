@@ -1,0 +1,42 @@
+  /* ====== General Styles ====== */
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-top: 40px;
+      color: #333;
+    }
+
+    /* ====== Mouse Event Styles ====== */
+    #mouseBtn {
+      padding: 10px 20px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+
+    /* ====== Keyboard Event Styles ====== */
+    #keyInput {
+      padding: 8px;
+      border: 1px solid #aaa;
+      margin-bottom: 10px;
+    }
+
+    /* ====== Form Event Styles ====== */
+    #myForm input {
+      padding: 8px;
+      margin-bottom: 10px;
+      width: 200px;
+    }
+
+    #myForm button {
+      padding: 8px 16px;
+      background: #2196F3;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
